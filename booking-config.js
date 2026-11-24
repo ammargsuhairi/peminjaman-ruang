@@ -1,1 +1,1 @@
-const maxBooking = 5;
+const maxBooking = 10;
